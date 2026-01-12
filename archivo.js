@@ -1,34 +1,25 @@
-//operadores de asignacion, incremento y decremento
+//operadores de comparacion
+let valor1, valor2;
+valor1 = 20;
+valor2 = "10";
 
-let a = 1; // operador de asignacion
-document.write('valor de a: ', a);
-document.write('<br>');
+document.write(valor1 > valor2); //comparando si valor1 es mayor que valor2
+document.write("<br>");
 
-a++; // aumenta valor en 1
-document.write('valor de a: ', a);
-document.write('<br>');
+document.write(valor1 < valor2); //comparando si valor1 es menor que valor2
+document.write("<br>");
 
+document.write(valor1 == valor2); //comparando si valor1 es igual a valor2
+document.write("<br>");
 
-a+=5; // aumenta variable
-document.write('valor de a: ', a);
-document.write('<br>');
+document.write(valor1 != valor2); //comparando si valor1 es diferente a valor2
+document.write("<br>");
 
-a--; // disminuye valor en 1
-document.write('valor de a: ', a);
-document.write('<br>');
+document.write(valor1 <= valor2); //comparando si valor1 es menor o igual a valor2
+document.write("<br>");
 
-a-=3; // resta variable    
-document.write('valor de a: ', a);
-document.write('<br>');
+document.write(valor1 >= valor2); //comparando si valor1 es mayor o igual a valor2
+document.write("<br>");
 
-a*=2; // multiplica variable
-document.write('valor de a: ', a);
-document.write('<br>');
-
-a/=3; // divide variable
-document.write('valor de a: ', a);
-document.write('<br>');
-
-a**=2; // eleva variable a la potencia
-document.write('valor de a: ', a);
-document.write('<br>');
+document.write(valor1 === valor2); //comparando si valor1 es estrictamente igual a valor2
+document.write("<br>");
